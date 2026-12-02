@@ -1,3 +1,4 @@
+# RCG-Net: Retinex-Corrected Guided Network for Underwater Images Enhancement and Color Correction
 + **Our code** is in the folder of "RCG-Net". We have uploaded the code, weight, and training sets now.  
 + **5 testing sets** and **1 testing set with varying noise types & levels** used in our paper are shown in the folder of "TestingSet"
 + **The output of our RCG-Net** is shown in the folder of "RCG-Net-output"  
@@ -6,9 +7,24 @@
 + **The codes of all IQA metrics** used in our paper **(PSNR & SSIM & UIQM & UCIQE & NIQE & URanker)** are given in the folder of "IQA_Evaluation". The subfolder "OtherNotUsedInPaper" also includes some metrics we didn't use like LPIPS & NUIQ.
 + **The results of Ablation Study** including the structure, input and loss are in the folder of "Ablation Study"
 
+
+### Notice: If you find this work helpful, please do not hesitate to cite our paper.
++ W. Song, S. Chen, Y. Wang, and Y. Du, “RCG-Net: Retinex-corrected guided network for underwater images enhancement and color correction,” IEEE Journal of Oceanic Engineering, pp. 1–22, 2026. DOI: 10.1109/JOE.2026.3732926
+
+>@ARTICLE{11820669,
+   author={Song, Wei and Chen, Shufan and Wang, Yan and Du, Yanling},  
+   journal={IEEE Journal of Oceanic Engineering},   
+   title={RCG-Net: Retinex-Corrected Guided Network for Underwater Images Enhancement and Color Correction},  
+   year={2026},  
+   volume={},  
+   number={},  
+   pages={1-22},  
+   keywords={Color;Modeling;Lighting;Noise;Degradation;Testing;Image enhancement;Estimation;Modules (abstract algebra);Measurement;Color correction;retinex-corrected model;three-domain joint loss function;underwater image enhancement (UIE)},  
+   doi={10.1109/JOE.2026.3732926}}
+
 ---
 
-# The subjective results of all 14 methods
+# Experiments: The subjective results of all 14 methods
 We compared RCG-Net with 14 UIE methods to demonstrate the superiority of our approach. These methods include two restoration method based on physical models: **GDCP (2018)** and **Retinex (2014)**; two traditional methods based on non-physical models: **Fusion (2012)** and **ZSRM (2024)**; ten data-driven and hybrid methods: **FUnIE-GAN (2020)** (GAN-based), **CCMSR-Net (2023)** (Multi-scale Retinex + CNN + Transformer) denoted as **CCMSR**
 in this paper, **PUGAN (2023)** (a physical model guided GAN), **WaterNet (2019)** (CNN-based), **Ucolor (2021)** (CNN + GDCP), **DICAM (2024)** (CNN based), **U-Shape Transformer (2023)** (Transformer-based), **CTM (2024)** (Transformer + CNN), **UWMamba (2024)** (Mamba + CNN), and **GuidedHybSensUIR (2025)** (Color Balance Prior + CNN + Transformer) (which we denote as HybSens). 
 
