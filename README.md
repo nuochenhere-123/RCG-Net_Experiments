@@ -16,6 +16,7 @@
    journal={IEEE Journal of Oceanic Engineering},   
    title={RCG-Net: Retinex-Corrected Guided Network for Underwater Images Enhancement and Color Correction},  
    year={2026},  
+   month={December},
    volume={},  
    number={},  
    pages={1-22},  
