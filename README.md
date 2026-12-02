@@ -9,9 +9,9 @@
 
 
 ### Notice: If you find this work helpful, please do not hesitate to cite our paper.
-+ W. Song, S. Chen, Y. Wang, and Y. Du, “RCG-Net: Retinex-corrected guided network for underwater images enhancement and color correction,” IEEE Journal of Oceanic Engineering, pp. 1–22, 2026. DOI: 10.1109/JOE.2026.3732926
++ *W. Song, S. Chen, Y. Wang, and Y. Du, “RCG-Net: Retinex-corrected guided network for underwater images enhancement and color correction,” IEEE Journal of Oceanic Engineering, pp. 1–22, 2026. DOI: 10.1109/JOE.2026.3732926*
 
->@ARTICLE{11820669,
+>*@ARTICLE{11820669,
    author={Song, Wei and Chen, Shufan and Wang, Yan and Du, Yanling},  
    journal={IEEE Journal of Oceanic Engineering},   
    title={RCG-Net: Retinex-Corrected Guided Network for Underwater Images Enhancement and Color Correction},  
@@ -20,7 +20,7 @@
    number={},  
    pages={1-22},  
    keywords={Color;Modeling;Lighting;Noise;Degradation;Testing;Image enhancement;Estimation;Modules (abstract algebra);Measurement;Color correction;retinex-corrected model;three-domain joint loss function;underwater image enhancement (UIE)},  
-   doi={10.1109/JOE.2026.3732926}}
+   doi={10.1109/JOE.2026.3732926}}*
 
 ---
 
